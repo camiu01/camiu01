@@ -43,7 +43,7 @@ reactions, a clock, Pomodoro timers, Pong, and phone notifications, weather, and
 navigation over BLE. Runs on LCD and AMOLED boards, and ships with a desktop
 emulator and native tests.
 
-**[View the repository →](https://github.com/camiu01/OTA-Bot-Mochi)**
+**[View the repository →](https://github.com/camiu01/OTA-Bot-Mochi)** · **[Website ↗](https://otabot.camiu01.dev)**
 
 ## Other projects
 
@@ -51,7 +51,7 @@ emulator and native tests.
 | :--- | :--- | :--- |
 | [TraceLink](https://github.com/camiu01/TraceLink) | ESP32 monitor for RS232, RS485, and CAN traffic, with a web dashboard and an optional MCP bridge. | C++, PlatformIO, JS |
 | [Haguruma](https://github.com/camiu01/Haguruma) · [live ↗](https://camiu01.github.io/Haguruma/) | Drivetrain simulator: gear ratios, shift points, tractive force. | TypeScript, Vite |
-| [BenchCore](https://github.com/camiu01/BenchCore) · [site ↗](https://benchcore-ten.vercel.app) | Self-hosted publishing platform for engineering notes. | SvelteKit, PostgreSQL |
+| [BenchCore](https://github.com/camiu01/BenchCore) · [site ↗](https://benchcore.camiu01.dev) | Self-hosted publishing platform for engineering notes. | SvelteKit, PostgreSQL |
 | [PolySheet](https://github.com/camiu01/PolySheet) · [live ↗](https://camiu01.github.io/PolySheet/) | Offline tabletop RPG character sheets, dice, and combat. | TypeScript, Vite |
 | [YAPBPS](https://github.com/camiu01/YAPBPS) | Parametric enclosure for DC-DC bench power supplies. | OpenSCAD |
 | [Omnistand](https://github.com/camiu01/Omnistand) | Parametric 3D-printable stand for handheld consoles. | OpenSCAD |
@@ -68,7 +68,7 @@ Also worked with: Swift/SwiftUI, Kotlin, Java, Unity/C# (XR).
 
 ## Contact
 
-For technical questions or collaboration, contact me on
+Website: [camiu01.dev](https://www.camiu01.dev). For technical questions or collaboration, contact me on
 [Telegram](https://t.me/CAMIU).
 
 For bugs and project-specific suggestions, open an issue
